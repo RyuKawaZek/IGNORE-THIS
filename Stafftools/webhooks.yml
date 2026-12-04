@@ -1,0 +1,321 @@
+# -------------------------------------------------------
+# StaffTools Discord Webhooks
+# Leave a URL empty ("") to disable that webhook.
+# -------------------------------------------------------
+
+webhooks:
+  ban:        ""
+  tempban:    ""
+  unban:      ""
+  mute:       ""
+  tempmute:   ""
+  unmute:     ""
+  kick:       ""
+  block:      ""
+  tempblock:  ""
+  unblock:    ""
+  freeze:     ""
+  tempfreeze: ""
+  unfreeze:   ""
+  qban:       ""
+  qmute:      ""
+  qblock:     ""
+
+# -------------------------------------------------------
+# Embed colors (decimal integer).
+#   Red    = 15158332  (#E74C3C)
+#   Orange = 15105570  (#E67E22)
+#   Green  =  3066993  (#2ECC71)
+#   Yellow = 16776960  (#FFFF00)
+#   Blue   =  3447003  (#3498DB)
+#   Purple = 10181046  (#9B59B6)
+# -------------------------------------------------------
+colors:
+  ban:        15158332
+  tempban:    15105570
+  unban:       3066993
+  mute:       10181046
+  tempmute:   15105570
+  unmute:      3066993
+  kick:       16776960
+  block:      15158332
+  tempblock:  15105570
+  unblock:     3066993
+  freeze:      3447003
+  tempfreeze:  3447003
+  unfreeze:    3066993
+  qban:       15158332
+  qmute:      10181046
+  qblock:     15158332
+
+# -------------------------------------------------------
+# Footer text shown on every embed. Leave empty to hide.
+# -------------------------------------------------------
+footer: "phcraft StaffTools"
+
+# -------------------------------------------------------
+# Embed format templates.
+# Available placeholders per action:
+#
+#   ban / tempban  : {player} {punisher} {reason} {date} {time}
+#   unban          : {player} {staff}
+#   mute / tempmute: {player} {punisher} {reason} {date} {time}
+#   unmute         : {player} {staff}
+#   kick           : {player} {punisher} {reason}
+#   block/tempblock: {player} {punisher} {reason} {time}
+#   unblock        : {player} {staff}
+#   freeze/tmpfrz  : {player} {punisher} {reason} {time}
+#   unfreeze       : {player} {staff}
+#
+# Each action has:
+#   title  - embed title line
+#   desc   - embed description line (shown below title)
+#   fields - list of field rows: each has label and value
+#            set inline: true to place fields side-by-side
+# -------------------------------------------------------
+formats:
+
+  ban:
+    title: "Permanent Ban"
+    desc:  "{player} was permanently banned."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false
+
+  tempban:
+    title: "Temporary Ban"
+    desc:  "{player} was banned for {time}."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Duration"
+        value:  "{time}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false
+
+  unban:
+    title: "Unban"
+    desc:  "{player} was unbanned."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{staff}"
+        inline: true
+
+  mute:
+    title: "Permanent Mute"
+    desc:  "{player} was permanently muted."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false
+
+  tempmute:
+    title: "Temporary Mute"
+    desc:  "{player} was muted for {time}."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Duration"
+        value:  "{time}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false
+
+  unmute:
+    title: "Unmute"
+    desc:  "{player} was unmuted."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{staff}"
+        inline: true
+
+  kick:
+    title: "Kick"
+    desc:  "{player} was kicked."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+
+  block:
+    title: "Command Block"
+    desc:  "{player} was permanently command-blocked."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+
+  tempblock:
+    title: "Temporary Command Block"
+    desc:  "{player} was command-blocked for {time}."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Duration"
+        value:  "{time}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+
+  unblock:
+    title: "Unblock"
+    desc:  "{player} was unblocked."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{staff}"
+        inline: true
+
+  freeze:
+    title: "Freeze"
+    desc:  "{player} was frozen."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+
+  tempfreeze:
+    title: "Temporary Freeze"
+    desc:  "{player} was frozen for {time}."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Duration"
+        value:  "{time}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+
+  unfreeze:
+    title: "Unfreeze"
+    desc:  "{player} was unfrozen."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{staff}"
+        inline: true
+
+  qban:
+    title: "Queued Ban"
+    desc:  "{player} was queue-banned."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false
+
+  qmute:
+    title: "Queued Mute"
+    desc:  "{player} was queue-muted."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false
+
+  qblock:
+    title: "Queued Command Block"
+    desc:  "{player} was queue-blocked from commands."
+    fields:
+      - label:  "Player"
+        value:  "{player}"
+        inline: true
+      - label:  "Staff"
+        value:  "{punisher}"
+        inline: true
+      - label:  "Reason"
+        value:  "{reason}"
+        inline: false
+      - label:  "Date"
+        value:  "{date}"
+        inline: false

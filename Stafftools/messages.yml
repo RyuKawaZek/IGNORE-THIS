@@ -1,0 +1,205 @@
+# =========================
+# GENERAL
+# =========================
+
+exception-msg: "§l§c»§r §e{player} §fis in the exceptions list and cannot be §cpunished§f."
+no-reason: "§fNo reason provided."
+not-found: "§l§c»§r §fPlayer §e{player} §fnot found."
+no-permission: "§l§c»§r §fYou don't have permission to use this command."
+in-game-only: "§l§c»§r §fThis command can only be used in-game."
+
+# =========================
+# USAGE MESSAGES
+# =========================
+
+ban-usage: "§l§c»§r §cUsage: §e/ban <player> §7[reason] [time]"
+unban-usage: "§l§c»§r §cUsage: §e/unban <player>"
+mute-usage: "§l§c»§r §cUsage: §e/mute <player> §7[reason] [time]"
+unmute-usage: "§l§c»§r §cUsage: §e/unmute <player>"
+block-usage: "§l§c»§r §cUsage: §e/block <player> §7[reason] [time]"
+unblock-usage: "§l§c»§r §cUsage: §e/unblock <player>"
+freeze-usage: "§l§c»§r §cUsage: §e/freeze <player> §7[reason] [time]"
+unfreeze-usage: "§l§c»§r §cUsage: §e/unfreeze <player>"
+kick-usage: "§l§c»§r §cUsage: §e/kick <player> §7[reason]"
+check-usage: "§l§c»§r §cUsage: §e/check <player>"
+clearchat-usage: "§l§c»§r §cUsage: §e/clearchat §7| /clearchat <player> | /clearchat me"
+exception-usage: "§l§c»§r §cUsage: §e/exception <add|remove|list> <player>"
+spectate-usage: "§l§c»§r §cUsage: §e/spectate <player|stop> §7[spectator]"
+alias-usage: "§l§c»§r §cUsage: §e/alias <cmd> <add|del|list> §7[alias]"
+
+# =========================
+# KICK SCREEN
+# =========================
+
+kick-msg: "§l§cYOU HAVE BEEN KICKED§r\n\n§8Reason: §f{reason}\n§8By: §e{punisher}\n\n§7If you think this is a mistake, please contact staff."
+kick-no-reason: "§l§cYOU HAVE BEEN KICKED§r\n\n§8Reason: §fNo reason provided\n§8By: §e{punisher}\n\n§7If you think this is a mistake, please contact staff."
+kick-broadcast: "§l§b»§r §e{player} §fwas §ckicked §fby §e{punisher} §ffor §c{reason}"
+
+# =========================
+# BAN SCREEN
+# =========================
+
+ban-msg: "§l§cYOU HAVE BEEN BANNED§r\n\n§8Type: §cPermanent Ban\n§8Reason: §f{reason}\n§8By: §e{punisher}\n\n§7You are not allowed to join this server."
+tempban-msg: "§l§cYOU HAVE BEEN TEMPORARILY BANNED§r\n\n§8Reason: §f{reason}\n§8By: §e{punisher}\n§8Remaining: §e{time}\n\n§7Your ban will expire automatically."
+
+# =========================
+# BAN / UNBAN
+# =========================
+
+already-banned: "§l§c»§r §e{player} §fis already §cbanned§f."
+broadcast-msg: "§l§b»§r §e{player} §fwas §cpermanently banned §fby §e{punisher} §ffor §c{reason}"
+tempban-broadcast: "§l§b»§r §e{player} §fwas §ctemporarily banned §fby §e{punisher} §ffor §c{reason} §7({time})"
+
+unban-success: "§l§a»§r §fYou unbanned §e{player}§f."
+unban-notfound: "§l§c»§r §fNo active ban found for §e{player}§f."
+unban-broadcast: "§l§b»§r §e{player} §fwas §aunbanned §fby §e{staff}"
+
+# =========================
+# MUTE
+# =========================
+
+already-muted: "§l§c»§r §e{player} §fis already §cmuted§f."
+mute-success: "§l§a»§r §fSuccessfully muted §e{player} §ffor §c{reason}§f."
+muted-msg: "§l§c»§r §fYou have been permanently §cmuted§f.\n§8Reason: §f{reason}\n§8By: §e{punisher}"
+tempmute-msg: "§l§c»§r §fYou are temporarily §cmuted§f.\n§8Reason: §f{reason}\n§8By: §e{punisher}\n§8Remaining: §e{time}"
+mute-msg: "§l§c»§r §fYou are §cmuted §fand cannot chat."
+mute-broadcast: "§l§b»§r §e{player} §fwas §cmuted §fby §e{punisher} §ffor §c{reason}"
+tempmute-broadcast: "§l§b»§r §e{player} §fwas §ctemporarily muted §fby §e{punisher} §ffor §c{reason} §7({time})"
+
+unmute-success: "§l§a»§r §fPlayer §e{player} §fwas unmuted§f."
+unmute-notfound: "§l§c»§r §fNo mute found for §e{player}§f."
+unmute-broadcast: "§l§b»§r §e{player} §fwas §aunmuted §fby §e{staff}"
+
+# =========================
+# BLOCK
+# =========================
+
+already-blocked: "§l§c»§r §e{player} §fis already §cblocked§f."
+block-msg: "§l§c»§r §fYou have been §cblocked from using commands§f.\n§8Reason: §f{reason}\n§8By: §e{punisher}"
+block-msg-temp: "§l§c»§r §fYou are §cblocked from using commands§f.\n§8Reason: §f{reason}\n§8By: §e{punisher}\n§8Remaining: §e{time}"
+block-broadcast: "§l§b»§r §e{player} §fwas §cblocked from commands §fby §e{punisher} §ffor §c{reason}"
+block-broadcast-temp: "§l§b»§r §e{player} §fwas §cblocked from commands §fby §e{punisher} §ffor §c{reason} §7({time})"
+
+unblock-success: "§l§a»§r §fSuccessfully unblocked §e{player}§f."
+unblock-notfound: "§l§c»§r §fNo block found for §e{player}§f."
+unblock-broadcast: "§l§b»§r §e{player} §fwas §aunblocked §fby §e{staff}"
+
+# =========================
+# FREEZE
+# =========================
+
+already-frozen: "§l§c»§r §e{player} §fis already §cfrozen§f."
+not-frozen: "§l§c»§r §e{player} §fis not frozen§f."
+freeze-success: "§l§a»§r §e{player} §fhas been §cpermanently frozen§f."
+freeze-success-temp: "§l§a»§r §e{player} §fhas been §cfrozen §ffor §e{time}§f."
+freeze-target: "§l§c»§r §fYou have been §cfrozen§f.\n§8Reason: §f{reason}\n§8By: §e{punisher}\n§7You cannot move until unfrozen."
+freeze-target-temp: "§l§c»§r §fYou have been §cfrozen §ffor §e{time}§f.\n§8Reason: §f{reason}\n§8By: §e{punisher}"
+freeze-broadcast: "§l§b»§r §e{player} §fwas §cfrozen §fby §e{punisher} §ffor §c{reason}"
+freeze-broadcast-temp: "§l§b»§r §e{player} §fwas §cfrozen §fby §e{punisher} §ffor §c{reason} §7({time})"
+freeze-popup: "§l§c» §fYou are frozen"
+
+unfreeze-success: "§l§a»§r §e{player} §fhas been §aunfrozen§f."
+unfreeze-target: "§l§a»§r §fYou have been §aunfrozen§f."
+unfreeze-broadcast: "§l§b»§r §e{player} §fwas §aunfrozen §fby §e{staff}"
+
+# =========================
+# EXCEPTION
+# =========================
+
+exception-added: "§l§a»§r §e{player} §fadded to exception list§f."
+exception-already: "§l§c»§r §e{player} §fis already in exception list§f."
+exception-empty: "§l§c»§r §fException list is empty§f."
+exception-list: "§l§b»§r §fExceptions: §e{list}"
+exception-notfound: "§l§c»§r §e{player} §fis not in exception list§f."
+exception-removed: "§l§a»§r §e{player} §fremoved from exception list§f."
+
+# =========================
+# CHECK
+# =========================
+
+check-header: "§l§b»§r §fCheck report for §e{player}"
+check-footer: "§8--------------------------"
+check-banned-no: "§8Banned: §aNo"
+check-banned-permanent: "§8Banned: §cYes (Permanent)"
+check-banned-temporary: "§8Banned: §eYes (Temporary)"
+check-banned-expired: "§8Banned: §7Expired"
+check-muted-no: "§8Muted: §aNo"
+check-muted-permanent: "§8Muted: §cYes (Permanent)"
+check-muted-temporary: "§8Muted: §eYes (Temporary)"
+check-muted-expired: "§8Muted: §7Expired"
+check-blocked-no: "§8Blocked: §aNo"
+check-blocked-yes: "§8Blocked: §cYes (Permanent)"
+check-blocked-temp: "§8Blocked: §eYes (Temporary)"
+check-frozen-no: "§8Frozen: §aNo"
+check-frozen-yes: "§8Frozen: §cYes (Permanent)"
+check-frozen-temp: "§8Frozen: §eYes (Temporary)"
+check-by: "§8By: §e{staff}"
+check-date: "§8Date: §e{date}"
+check-reason: "§8Reason: §f{reason}"
+check-remaining: "§8Remaining: §e{time}"
+check-no-record: "§l§c»§r §fNo record found for §e{player}"
+
+# =========================
+# BAN LIST
+# =========================
+
+banlist-header: "§l§b»§r §fBan List §7(Page §e{page}§7/§e{max}§7)"
+banlist-empty: "§l§c»§r §fNo banned players found"
+banlist-empty-filter: "§l§c»§r §fNo results for §e{search}"
+banlist-entry: "§8{index}. §e{player} §7- §f{type} §7- §c{reason}"
+banlist-next: "§7Use §e/banlist {next} §7for more"
+
+# =========================
+# MUTE LIST
+# =========================
+
+mutelist-header: "§l§b»§r §fMute List §7(Page §e{page}§7/§e{max}§7)"
+mutelist-entry: "§8{index}. §e{player} §7- §f{type}"
+mutelist-empty: "§l§c»§r §fNo muted players found"
+mutelist-empty-filter: "§l§c»§r §fNo results for §e{search}"
+mutelist-next: "§7Use §e{next} §7for more"
+
+# =========================
+# SPECTATE
+# =========================
+
+spectate-stop: "§l§a»§r §fYou stopped spectating§f."
+spectate-not-spectating: "§l§c»§r §fYou are not spectating anyone§f."
+spectate-flight: "§l§a»§r §fNow spectating §e{player} §fin flight mode§f."
+spectate-spectator: "§l§a»§r §fNow spectating §e{player} §fin spectator mode§f."
+spectate-enabled: "§l§a»§r §fSpectator mode enabled§f."
+spectate-self: "§l§c»§r §fYou cannot spectate yourself§f."
+
+# =========================
+# ALIAS
+# =========================
+
+alias-added: "§l§a»§r §e{alias} §fadded to §e{cmd}"
+alias-deleted: "§l§c»§r §e{alias} §fremoved from §e{cmd}"
+alias-list: "§l§b»§r §fAliases for §e{cmd}: §7{aliases}"
+alias-not-found: "§l§c»§r §fCommand §e{cmd} not found"
+alias-none: "§l§c»§r §fNo aliases for §e{cmd}"
+
+# =========================
+# QUEUE (Q-COMMANDS: /qban /qmute /qblock)
+# Target can be a player name, IP, or CID — auto-detected.
+# =========================
+
+queue-usage: "§l§c»§r §cUsage: §e/q{action} <player|ip|cid> §7[reason] [time]§f, or §e/q{action} list"
+queue-already: "§l§c»§r §e{target} §fis already queued for §c{action}§f."
+queue-added: "§l§a»§r §fQueued a §c{action} §ffor §e{target} §7({type})§f. Reason: §c{reason}"
+queue-added-temp: "§l§a»§r §fQueued a §c{action} §ffor §e{target} §7({type})§f for §e{time}§f. Reason: §c{reason}"
+queue-broadcast: "§l§b»§r §e{target} §7({type})§f was queued for a §c{action} §fby §e{punisher} §ffor §c{reason}"
+queue-enforced: "§l§a»§r §e{target} §fwas online and has been §c{action}ned §fimmediately."
+queue-list-header: "§l§b»§r §f{action} Queue §7(Page §e{page}§7/§e{max}§7)"
+queue-list-entry: "§8{index}. §e{target} §7- §f{type} §7- §c{reason}"
+queue-list-empty: "§l§c»§r §fNo queued {action} entries found"
+queue-list-empty-filter: "§l§c»§r §fNo results for §e{search}"
+queue-list-next: "§7Use §e/q{action} list {next} §7for more"
+
+# =========================
+# STAFF HELP
+# =========================
+
+
+stafftools-commands: "§l§b»§r §fStaff Commands\n§b» §e/ban <player> §7[reason] [time] §f- Ban (permanent or temp)\n§b» §e/unban <player> §f- Unban a player\n§b» §e/mute <player> §7[reason] [time] §f- Mute (permanent or temp)\n§b» §e/unmute <player> §f- Unmute a player\n§b» §e/block <player> §7[reason] [time] §f- Block commands (permanent or temp)\n§b» §e/unblock <player> §f- Unblock a player\n§b» §e/freeze <player> §7[reason] [time] §f- Freeze (permanent or temp)\n§b» §e/unfreeze <player> §f- Unfreeze a player\n§b» §e/kick <player> §7[reason] §f- Kick a player\n§b» §e/check <player> §f- View punishment record\n§b» §e/banlist §7[page] [search] §f- List banned players\n§b» §e/mutelist §7[page] [search] §f- List muted players\n§b» §e/qban|qmute|qblock <player|ip|cid> §7[reason] [time] §f- Queue a punishment by name/IP/CID (works offline)\n§b» §e/qban|qmute|qblock list §7[search] [page] §f- List queued punishments\n§b» §e/spectate <player|stop> §f- Spectate system\n§b» §e/exception <add|remove|list> §f- Manage exceptions\n§b» §e/alias <cmd> <add|del|list> §f- Manage aliases"

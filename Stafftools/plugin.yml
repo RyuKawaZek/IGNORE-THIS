@@ -1,0 +1,81 @@
+name: StaffTools
+version: 1.0.0
+main: stafftools\Main
+api: [2.0.0]
+author: Zeketsu
+description: Staff punishment tools with bans, mutes, kicks, blocks, and more
+
+permissions:
+  stafftools.commands.use:
+    description: Access to all StaffTools commands
+    default: op
+    children:
+      stafftools.command.pban:
+        description: Permanently ban a player
+        default: op
+      stafftools.command.unban:
+        description: Unban a player
+        default: op
+      stafftools.command.tban:
+        description: Temporarily ban a player
+        default: op
+      stafftools.command.tunban:
+        description: Remove a temporary ban
+        default: op
+      stafftools.command.banlist:
+        description: View the ban list
+        default: op
+      stafftools.command.mute:
+        description: Permanently mute a player
+        default: op
+      stafftools.command.unmute:
+        description: Unmute a player
+        default: op
+      stafftools.command.tmute:
+        description: Temporarily mute a player
+        default: op
+      stafftools.command.tunmute:
+        description: Remove a temporary mute
+        default: op
+      stafftools.command.mutelist:
+        description: View the mute list
+        default: op
+      stafftools.command.freeze:
+        description: Freeze a player
+        default: op
+      stafftools.command.unfreeze:
+        description: Unfreeze a player
+        default: op
+      stafftools.command.kick:
+        description: Kick a player
+        default: op
+      stafftools.command.check:
+        description: Check a player's punishments
+        default: op
+      stafftools.command.exception:
+        description: Manage punishment exceptions
+        default: op
+      stafftools.command.block:
+        description: Block a player from using commands
+        default: op
+      stafftools.command.clearchat:
+        description: Clear the chat
+        default: op
+      stafftools.command.spectate:
+        description: Spectate a player
+        default: op
+      stafftools.command.alias:
+        description: Manage command aliases
+        default: op
+      stafftools.command.stafftools:
+        description: View StaffTools help
+        default: op
+      stafftools.command.qban:
+        description: Queue-ban a player by name, IP, or CID (works offline)
+        default: op
+      stafftools.command.qmute:
+        description: Queue-mute a player by name, IP, or CID (works offline)
+        default: op
+      stafftools.command.qblock:
+        description: Queue-block a player by name, IP, or CID (works offline)
+        default: op
