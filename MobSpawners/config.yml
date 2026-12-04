@@ -1,0 +1,102 @@
+# -----------------------------------------------
+#   MobSpawners Plugin - Configuration v2.1
+# -----------------------------------------------
+
+# Worlds where spawners cannot be placed
+restricted-worlds:
+  - spawn
+  - hub
+  - pvp
+
+# WorldGuardian region checks
+enable-worldguardian: true
+allow-in-owned-regions: true
+allow-in-wilderness: true
+
+# -----------------------------------------------
+#   Spawner Limits — Rank System (PurePerms)
+#   Controls how many total STACKED spawners a
+#   player can own (sum of all count fields).
+#   Use -1 for unlimited.
+# -----------------------------------------------
+rank-limits:
+  default: 5
+  vip: 10
+  premium: 20
+  mvp: 35
+  elite: 60
+  legend: 100
+  admin: -1
+
+# -----------------------------------------------
+#   Spot Limit — distinct placement locations
+#
+#   A "spot" is a unique x/y/z position where a
+#   spawner has been placed. Stacking more spawners
+#   on the same spot does NOT use an extra spot.
+#
+#   Example: max-spots-per-player: 3 means a player
+#   can place spawners at 3 different locations.
+#   They can still stack up to rank-limits worth
+#   of spawners across those 3 spots.
+#
+#   Use -1 for unlimited spots.
+# -----------------------------------------------
+max-spots-per-player: 3
+
+# Per-rank spot overrides (PurePerms).
+# Falls back to max-spots-per-player if rank not listed.
+spot-limits:
+  default: 3
+  vip: 5
+  premium: 8
+  mvp: 12
+  elite: 20
+  legend: 35
+  admin: -1
+
+# -----------------------------------------------
+#   Stacking & Placement
+# -----------------------------------------------
+min-distance-between: 5
+nearby-radius: 20
+max-in-radius: 10
+
+# -----------------------------------------------
+#   Tier Upgrade Costs (ZEconomy gems)
+# -----------------------------------------------
+upgrade-costs:
+  1: 0      # Tier 1 — base (free)
+  2: 5      # Tier 2
+  3: 15     # Tier 3
+  4: 30     # Tier 4
+  5: 60     # Tier 5
+
+# -----------------------------------------------
+#   Drop production
+#   Spawners no longer make money. They produce the
+#   mob's drops (see spawners.yml) into their own
+#   storage; collect from the GUI or sneak+right-click.
+# -----------------------------------------------
+
+# How many items ONE spawner can store before it pauses.
+# Stacked spawners multiply this (cap = value x count).
+storage-cap-per-spawner: 256
+
+# Drop-speed multiplier per tier (higher = faster drops)
+tier-multipliers:
+  1: 1
+  2: 1.5
+  3: 2
+  4: 3
+  5: 4
+
+# -----------------------------------------------
+#   Gem refund on break
+# -----------------------------------------------
+gem-refund-percent: 80
+
+# -----------------------------------------------
+#   Logging
+# -----------------------------------------------
+placement: true

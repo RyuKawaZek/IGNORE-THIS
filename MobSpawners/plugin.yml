@@ -1,0 +1,30 @@
+name: MobSpawners
+main: spawners\Main
+version: 3.0.0
+api: [2.0.0]
+author: DqddyD3v & Zeketsu OFC
+load: POSTWORLD
+description: Upgradeable mob spawner blocks that produce mob drops (ZEconomy gem upgrades)
+
+softdepend:
+  - ZEconomy
+  - EconomyAPI
+  - PurePerms
+  - WorldGuardian
+
+permissions:
+  spawners.command:
+    description: Use /spawner commands
+    default: true
+  spawners.place:
+    description: Place spawner blocks
+    default: true
+  spawners.admin:
+    description: Admin commands (give, force actions)
+    default: op
+  spawners.list.others:
+    description: View other players' spawner lists
+    default: op
+  spawners.op:
+    description: Interact with and break any spawner (staff override)
+    default: op

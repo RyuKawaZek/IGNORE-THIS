@@ -1,0 +1,82 @@
+# MobSpawners — Spawner Types
+# Block 52 = Monster Spawner (damage value = spawner type)
+#
+# interval = seconds between drop cycles for ONE Tier-I spawner
+# drops    = what one cycle produces:
+#              id / meta  item id and damage value
+#              min / max  random amount per cycle
+#              chance     optional, percent (default 100)
+#
+# Speed is multiplied by the tier (config.yml > tier-multipliers) and by the
+# stack count. Items are stored in the spawner until the owner collects them.
+# Change anything here and restart (or /reload).
+
+"52:0":
+  name: "§6Pig Spawner"
+  interval: 12
+  drops:
+    - {id: 319, meta: 0, min: 1, max: 2}
+"52:1":
+  name: "§6Sheep Spawner"
+  interval: 15
+  drops:
+    - {id: 35, meta: 0, min: 1, max: 1}
+"52:2":
+  name: "§6Cow Spawner"
+  interval: 12
+  drops:
+    - {id: 334, meta: 0, min: 1, max: 2}
+    - {id: 363, meta: 0, min: 1, max: 2}
+"52:3":
+  name: "§6Chicken Spawner"
+  interval: 10
+  drops:
+    - {id: 288, meta: 0, min: 1, max: 2}
+    - {id: 365, meta: 0, min: 1, max: 1}
+    - {id: 344, meta: 0, min: 1, max: 1, chance: 30}
+"52:4":
+  name: "§6Squid Spawner"
+  interval: 15
+  drops:
+    - {id: 351, meta: 0, min: 1, max: 2}
+"52:10":
+  name: "§cZombie Spawner"
+  interval: 15
+  drops:
+    - {id: 367, meta: 0, min: 1, max: 2}
+    - {id: 265, meta: 0, min: 1, max: 1, chance: 3}
+"52:11":
+  name: "§cCreeper Spawner"
+  interval: 18
+  drops:
+    - {id: 289, meta: 0, min: 1, max: 2}
+"52:12":
+  name: "§cSkeleton Spawner"
+  interval: 18
+  drops:
+    - {id: 352, meta: 0, min: 1, max: 2}
+    - {id: 262, meta: 0, min: 1, max: 2}
+"52:13":
+  name: "§cSpider Spawner"
+  interval: 18
+  drops:
+    - {id: 287, meta: 0, min: 1, max: 2}
+    - {id: 375, meta: 0, min: 1, max: 1, chance: 30}
+"52:34":
+  name: "§4Blaze Spawner"
+  interval: 25
+  drops:
+    - {id: 369, meta: 0, min: 1, max: 1, chance: 70}
+"52:57":
+  name: "§4Witch Spawner"
+  interval: 25
+  drops:
+    - {id: 348, meta: 0, min: 1, max: 2, chance: 60}
+    - {id: 331, meta: 0, min: 1, max: 2, chance: 60}
+    - {id: 353, meta: 0, min: 1, max: 1, chance: 40}
+    - {id: 289, meta: 0, min: 1, max: 1, chance: 40}
+"52:15":
+  name: "§5Enderman Spawner"
+  interval: 40
+  drops:
+    - {id: 368, meta: 0, min: 1, max: 1, chance: 60}
