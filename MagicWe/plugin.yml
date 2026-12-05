@@ -1,0 +1,105 @@
+name: MagicWE @zeketsu
+main: MagicWE\Main
+version: 1.7.0
+api: [1.0.0, 2.0.0]
+load: STARTUP
+author: Zeketsu - @Ryukawa Zeketsu 
+description: WorldEdit-like commands for PocketMine-MP.
+
+commands:
+  /pos1:
+    description: Set position 1.
+    permission: magicwe.command.pos1
+
+  /pos2:
+    description: Set position 2.
+    permission: magicwe.command.pos2
+
+  /set:
+    description: Set all blocks in selection to a specified block.
+    permission: magicwe.command.set
+
+  /replace:
+    description: Replace specific blocks in selection with another block.
+    permission: magicwe.command.replace
+
+  /copy:
+    description: Copy the current selection.
+    permission: magicwe.command.copy
+
+  /paste:
+    description: Paste the copied selection.
+    permission: magicwe.command.paste
+
+  /undo:
+    description: Undo the last action.
+    permission: magicwe.command.undo
+
+  /redo:
+    description: Redo the last undone action.
+    permission: magicwe.command.redo
+
+  /flip:
+    description: Flip the clipboard along an axis.
+    permission: magicwe.command.flip
+
+  /wand:
+    description: Toggle the WorldEdit wand (wooden axe) tool.
+    permission: magicwe.command.wand
+
+  /schem:
+    description: Schematic commands (load, paste, save).
+    permission: magicwe.command.schem
+
+  /cyl:
+    description: Create a filled cylinder.
+    permission: magicwe.command.cyl
+
+  /hcyl:
+    description: Create a hollow cylinder.
+    permission: magicwe.command.hcyl
+
+  /wall:
+    description: Create a hollow box wall.
+    permission: magicwe.command.wall
+
+  /up:
+    description: Build a column of blocks upwards.
+    permission: magicwe.command.up
+
+  /sphere:
+    description: Create a filled or hollow sphere.
+    permission: magicwe.command.sphere
+
+  /help:
+    description: Send help list commands of MagicWE 
+    permission: magicwe.command.help
+
+permissions:
+  magicwe.all:
+    description: Access to all MagicWE commands.
+    default: op
+    children:
+      magicwe.command.pos1: true
+      magicwe.command.pos2: true
+      magicwe.command.set: true
+      magicwe.command.replace: true
+      magicwe.command.copy: true
+      magicwe.command.paste: true
+      magicwe.command.undo: true
+      magicwe.command.redo: true
+      magicwe.command.flip: true
+      magicwe.command.wand: true
+      magicwe.command.schem: true
+      magicwe.command.cyl: true
+      magicwe.command.hcyl: true
+      magicwe.command.wall: true
+      magicwe.command.up: true
+      magicwe.command.sphere: true
+      magicwe.command.help: true
+
+  magicwe.*:
+    description: Allows access to all MagicWE commands. (alias of magicwe.all)
+    default: op
+    children:
+      magicwe.all: true
